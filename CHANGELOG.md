@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.4.5
+
+* Zielwerte vom 04.12.2026: 120 Abrufe ueber alle Spezialisierungen in Mythic+ und Raid, 10113 ausgewertete Spieler (kleinste Gruppe 43).
+* Deutlichere Verschiebungen (ab 2 Prozentpunkten): Taeuschung-Schurke (Raid), Daemonologie-Hexenmeister (Raid), Windwandler-Moench (Raid), Verstaerker-Schamane (Raid), Nebelwirker-Moench (Mythic+), Arkan-Magier (mplusMid).
+
 ## 1.4.4
 
 * Zielwerte vom 27.11.2026: 120 Abrufe ueber alle Spezialisierungen in Mythic+ und Raid, 10081 ausgewertete Spieler (kleinste Gruppe 46).
