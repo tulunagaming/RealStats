@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.4.6
+
+* Zielwerte vom 11.12.2026: 120 Abrufe ueber alle Spezialisierungen in Mythic+ und Raid, 10007 ausgewertete Spieler (kleinste Gruppe 44).
+* Deutlichere Verschiebungen (ab 2 Prozentpunkten): Meucheln-Schurke (Raid), Verstaerker-Schamane (Raid), Daemonologie-Hexenmeister (Raid), Meucheln-Schurke (Mythic+), Heilig-Priester (Mythic+), Blut-Todesritter (Raid).
+
 ## 1.4.5
 
 * Zielwerte vom 04.12.2026: 120 Abrufe ueber alle Spezialisierungen in Mythic+ und Raid, 10113 ausgewertete Spieler (kleinste Gruppe 43).
