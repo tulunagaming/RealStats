@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.4.7
+
+* Zielwerte vom 18.12.2026: 120 Abrufe ueber alle Spezialisierungen in Mythic+ und Raid, 10068 ausgewertete Spieler (kleinste Gruppe 43).
+* Deutlichere Verschiebungen (ab 2 Prozentpunkten): Taeuschung-Schurke (Raid), Meucheln-Schurke (Mythic+), Daemonologie-Hexenmeister (Raid), Blut-Todesritter (Raid).
+* Median-Itemlevel der Besten 335 -> 336, die Summen-Zeile steigt entsprechend mit.
+
 ## 1.4.6
 
 * Zielwerte vom 11.12.2026: 120 Abrufe ueber alle Spezialisierungen in Mythic+ und Raid, 10007 ausgewertete Spieler (kleinste Gruppe 44).
