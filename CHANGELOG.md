@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.4.8
+
+* Zielwerte vom 24.12.2026: 120 Abrufe ueber alle Spezialisierungen in Mythic+ und Raid, 10033 ausgewertete Spieler (kleinste Gruppe 45).
+* Deutlichere Verschiebungen (ab 2 Prozentpunkten): Taeuschung-Schurke (Raid), Windwandler-Moench (Raid), Braumeister-Moench (Mythic+), Verstaerker-Schamane (mplusMid), Schutz-Paladin (mplusMid).
+
 ## 1.4.7
 
 * Zielwerte vom 18.12.2026: 120 Abrufe ueber alle Spezialisierungen in Mythic+ und Raid, 10068 ausgewertete Spieler (kleinste Gruppe 43).
