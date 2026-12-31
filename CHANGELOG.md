@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.4.9
+
+* Zielwerte vom 31.12.2026: 120 Abrufe ueber alle Spezialisierungen in Mythic+ und Raid, 9973 ausgewertete Spieler (kleinste Gruppe 44).
+* Deutlichere Verschiebungen (ab 2 Prozentpunkten): Daemonologie-Hexenmeister (Raid), Arkan-Magier (Raid), Arkan-Magier (Mythic+).
+
 ## 1.4.8
 
 * Zielwerte vom 24.12.2026: 120 Abrufe ueber alle Spezialisierungen in Mythic+ und Raid, 10033 ausgewertete Spieler (kleinste Gruppe 45).
